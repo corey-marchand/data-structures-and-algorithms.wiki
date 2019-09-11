@@ -12,6 +12,7 @@ space-around: items are evenly distributed in the line with equal space around t
 space-evenly: items are distributed so that the spacing between any two items (and the space to the edges) is equal.
 
 * Flexbox terminology: 
+
 main axis - The main axis of a flex container is the primary axis along which flex items are laid out. Beware, it is not necessarily horizontal; it depends on the flex-direction property (see below).
 main-start | main-end - The flex items are placed within the container starting from main-start and going to main-end.
 main size - A flex item's width or height, whichever is in the main dimension, is the item's main size. The flex item's main size property is either the ‘width’ or ‘height’ property, whichever is in the main dimension.
